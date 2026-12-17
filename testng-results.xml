@@ -2,20 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-16T16:59:09 UTC" name="Regression" finished-at="2026-12-16T16:59:13 UTC" duration-ms="4104">
+  <suite started-at="2026-12-17T12:46:46 UTC" name="Regression" finished-at="2026-12-17T12:46:57 UTC" duration-ms="11218">
     <groups>
     </groups>
-    <test started-at="2026-12-16T16:59:09 UTC" name="Valid login with the standard user" finished-at="2026-12-16T16:59:13 UTC" duration-ms="4104">
+    <test started-at="2026-12-17T12:46:46 UTC" name="Valid login with the standard user" finished-at="2026-12-17T12:46:57 UTC" duration-ms="11218">
       <class name="com.luxequality.tests.Login">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.luxequality.tests.Login@4313f5bc]" started-at="2026-12-16T16:59:09 UTC" name="setup" finished-at="2026-12-16T16:59:12 UTC" duration-ms="3126" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.luxequality.tests.Login@4313f5bc]" started-at="2026-12-17T12:46:46 UTC" name="setup" finished-at="2026-12-17T12:46:56 UTC" duration-ms="9714" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="LoginToWebsite()[pri:0, instance:com.luxequality.tests.Login@4313f5bc]" started-at="2026-12-16T16:59:12 UTC" name="LoginToWebsite" finished-at="2026-12-16T16:59:13 UTC" duration-ms="873" status="PASS">
+        <test-method signature="LoginToWebsite()[pri:0, instance:com.luxequality.tests.Login@4313f5bc]" started-at="2026-12-17T12:46:56 UTC" name="LoginToWebsite" finished-at="2026-12-17T12:46:57 UTC" duration-ms="1399" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LoginToWebsite -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.luxequality.tests.Login@4313f5bc]" started-at="2026-12-16T16:59:13 UTC" name="tearDown" finished-at="2026-12-16T16:59:13 UTC" duration-ms="80" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.luxequality.tests.Login@4313f5bc]" started-at="2026-12-17T12:46:57 UTC" name="tearDown" finished-at="2026-12-17T12:46:57 UTC" duration-ms="82" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
